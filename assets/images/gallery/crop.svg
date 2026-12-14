@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#4a2e27"/><stop offset="1" stop-color="#32201c"/></radialGradient>
+<clipPath id="head"><ellipse cx="150" cy="140" rx="56" ry="68"/></clipPath>
+<linearGradient id="fadeg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241b16" stop-opacity=".85"/><stop offset="1" stop-color="#241b16" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="300" height="300" fill="url(#bg)"/>
+<circle cx="150" cy="140" r="112" fill="none" stroke="#c8a46a" stroke-opacity=".35" stroke-width="1.5"/>
+<circle cx="150" cy="140" r="122" fill="none" stroke="#c8a46a" stroke-opacity=".18" stroke-width="1" stroke-dasharray="2 5"/>
+<path d="M36 300c8-58 56-82 114-82s106 24 114 82z" fill="#151110"/>
+<path d="M112 222l38 26 38-26" fill="none" stroke="#c8a46a" stroke-width="2.5" stroke-opacity=".8"/>
+<path d="M60 300c4-26 14-44 30-56M240 300c-4-26-14-44-30-56" stroke="#efe6d8" stroke-opacity=".08" stroke-width="10" fill="none"/>
+<rect x="128" y="180" width="44" height="52" rx="14" fill="#ad8460"/>
+<ellipse cx="94" cy="148" rx="9" ry="15" fill="#ad8460"/>
+<ellipse cx="206" cy="148" rx="9" ry="15" fill="#ad8460"/>
+<ellipse cx="150" cy="140" rx="56" ry="68" fill="#c99f79"/>
+<path d="M150 196c-22 0-40-10-50-28 6 26 26 44 50 44s44-18 50-44c-10 18-28 28-50 28z" fill="#ad8460" opacity=".55"/>
+<path d="M140 176c6 4 14 4 20 0" stroke="#8a5f45" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M120 128c6-4 14-5 21-2M159 126c7-3 15-2 21 2" stroke="#241b16" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M150 136v18c0 3-2 5-5 5" stroke="#ad8460" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+<g clip-path="url(#head)"><rect x="90" y="104" width="20" height="56" fill="url(#fadeg)"/><rect x="190" y="104" width="20" height="56" fill="url(#fadeg)"/></g><path d="M94 118c-2-44 28-58 56-58s58 14 56 58l-8-8-8 9-9-11-9 11-10-12-10 12-10-12-9 12-10-11-8 9-9-9z" fill="#241b16"/><path d="M120 70l6 10M140 64l4 12M160 64l-2 12M180 70l-6 10" stroke="#3a2d24" stroke-width="4" stroke-linecap="round"/>
+</svg>

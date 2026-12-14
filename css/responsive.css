@@ -1,0 +1,62 @@
+/* =========================================================
+   Barbería El Corte — Responsive
+   ========================================================= */
+@media (max-width: 1024px) {
+    .site-nav { gap: 22px; }
+    .ritual-steps { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
+    .ritual-steps li:nth-child(3)::before { display: none; }
+}
+
+@media (max-width: 900px) {
+    .menu-toggle { display: block; position: relative; z-index: 130; }
+    .site-nav {
+        position: fixed; top: 0; right: 0; z-index: 120;
+        width: min(84vw, 340px); height: 100vh; height: 100dvh;
+        flex-direction: column; align-items: stretch; gap: 0;
+        padding: 100px 28px 32px;
+        background: var(--ink-2); border-left: 1px solid var(--line);
+        transform: translateX(100%); visibility: hidden;
+        transition: transform .35s var(--ease), visibility 0s linear .35s;
+    }
+    .nav-open .site-nav { transform: none; visibility: visible; transition: transform .35s var(--ease); }
+    .site-nav a:not(.btn) { padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 1.05rem; }
+    .site-nav a:not(.btn)::after { display: none; }
+    .nav-cta { margin-top: 24px; }
+    .nav-overlay { display: block; position: fixed; inset: 0; z-index: 110; background: rgba(0, 0, 0, .6); opacity: 0; pointer-events: none; transition: opacity .3s; }
+    .nav-open .nav-overlay { opacity: 1; pointer-events: auto; }
+
+    .hero { padding: 60px 0 80px; }
+    .hero-inner { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+    .hero-lead, .hero-stats { margin-inline: auto; }
+    .hero-actions { justify-content: center; }
+    .hero-emblem { width: min(320px, 80%); order: -1; }
+
+    .estilos-grid, .barberos-grid, .testimonios-grid { grid-template-columns: repeat(2, 1fr); }
+    .reserva-inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .section { padding: 76px 0; }
+    .topbar-item:not(a) { display: none; }
+    .section-head h2 { padding: 0 44px; }
+    .section-head h2::before, .section-head h2::after { width: 28px; }
+    .hero-stats strong { font-size: 2.1rem; }
+    .hero-stats li + li { padding-left: 14px; }
+    .hero-stats li { padding-right: 10px; }
+
+    .carta-line h3 { font-size: 1.35rem; white-space: normal; }
+    .carta-price { font-size: 1.5rem; }
+    .carta-meta { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .carta-tag { display: inline-block; top: -2px; }
+
+    .ritual-steps { grid-template-columns: 1fr; }
+    .ritual-steps li::before { display: none; }
+
+    .estilos-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .estilo-name { font-size: 1.25rem; padding: 30px 12px 10px; }
+    .estilo-ask { display: none; }
+    .barberos-grid, .testimonios-grid { grid-template-columns: 1fr; }
+    .field-row { grid-template-columns: 1fr; }
+    .footer-contact { text-align: left; }
+    .site-footer { padding-bottom: 96px; }
+}
